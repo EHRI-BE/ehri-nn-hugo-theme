@@ -27,6 +27,13 @@
       object-fit: cover;
     }
   }
+  .resource-card-details {
+    padding-top: $space-sm;
+    padding-bottom: $space-sm;
+    font-weight: $font-weight-bolder;
+    font-size: $font-size-sm;
+
+  }
   .resource-info {
     padding: $space-lg;
     display: grid;

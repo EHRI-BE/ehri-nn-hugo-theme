@@ -113,3 +113,6 @@ social_bluesky:
 
 social_bluesky_follow:
   other: Follow us on Bluesky
+
+learn_more_about:
+  other: Learn more about {{ .Name }}
